@@ -25,7 +25,7 @@ export const profile = {
 export const about = {
   heading: 'About Me',
   paragraphs: [
-    "I'm a third-year Information Technology undergraduate at Bhagwan Parshuram Institute of Technology, GGSIPU, carrying a 9.24/10 CGPA and graduating in 2027.",
+    "I'm a final-year Information Technology undergraduate at Bhagwan Parshuram Institute of Technology, GGSIPU, carrying a 9.24/10 CGPA and graduating in 2027.",
     "Right now I'm an SDE Intern at Amazon, where I build features end to end - React and TypeScript on the front end, service logic and data models on the back. Before that I spent a summer as a Business Intelligence Engineer Intern writing ETL workflows over millions of customer records.",
     'Outside of work I build full-stack side projects to try things I would not otherwise reach for, and I mentor juniors through my college technical council.',
   ],
